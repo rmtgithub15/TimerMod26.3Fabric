@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "simpletimer",
+  "version": "1.0.0",
+  "name": "Simple Timer",
+  "environment": "client",
+  "entrypoints": { "client": ["timer.TimerMod"] },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "fabric-api": "*" }
+}
